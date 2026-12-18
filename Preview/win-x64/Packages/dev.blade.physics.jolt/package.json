@@ -1,0 +1,9 @@
+{
+  "name": "dev.blade.physics.jolt",
+  "displayName": "Blade Physics (Jolt)",
+  "version": "0.1.0",
+  "description": "Jolt rigid bodies and primitive colliders for BladeEngine.",
+  "dependencies": {
+    "dev.blade.framework": "0.3.0"
+  }
+}

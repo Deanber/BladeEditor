@@ -1,0 +1,18 @@
+using BladeEditor.EditorUI;
+using BladeEditor.Extensibility;
+
+public sealed class __CLASS_NAME__ : IEditorModule
+{
+    public void Initialize(IEditorHost host)
+    {
+        const string greeting = "Hello, BladeEngine!";
+        var root = new Stack { Padding = 8 };
+        var message = new TextField("Message", value => host.Log(value)) { Value = greeting };
+        root.Add(new Label("__CLASS_NAME__"));
+        root.Add(message);
+        root.Add(new Button("Reset", () => message.Value = greeting));
+        host.RegisterEditorPanel("__CLASS_NAME__", "__CLASS_NAME__", root);
+    }
+
+    public void Dispose() { }
+}

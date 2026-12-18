@@ -1,0 +1,201 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "BladeEngine.WebView/1.0.0": {
+        "dependencies": {
+          "CefSharp.WinForms.NETCore": "158.0.70"
+        },
+        "runtime": {
+          "BladeEngine.WebView.dll": {}
+        }
+      },
+      "CefSharp.Common.NETCore/158.0.70": {
+        "dependencies": {
+          "chromiumembeddedframework.runtime": "158.0.7"
+        },
+        "runtimeTargets": {
+          "runtimes/win-arm64/lib/net6.0/CefSharp.Core.Runtime.dll": {
+            "rid": "win-arm64",
+            "assetType": "runtime",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-arm64/lib/net6.0/CefSharp.Core.dll": {
+            "rid": "win-arm64",
+            "assetType": "runtime",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-arm64/lib/net6.0/CefSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "runtime",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-arm64/lib/net6.0/Ijwhost.dll": {
+            "rid": "win-arm64",
+            "assetType": "runtime",
+            "fileVersion": "6.0.3324.36610"
+          },
+          "runtimes/win-x64/lib/net6.0/CefSharp.Core.Runtime.dll": {
+            "rid": "win-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x64/lib/net6.0/CefSharp.Core.dll": {
+            "rid": "win-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x64/lib/net6.0/CefSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "runtime",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x64/lib/net6.0/Ijwhost.dll": {
+            "rid": "win-x64",
+            "assetType": "runtime",
+            "fileVersion": "6.0.3324.36610"
+          },
+          "runtimes/win-x86/lib/net6.0/CefSharp.Core.Runtime.dll": {
+            "rid": "win-x86",
+            "assetType": "runtime",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x86/lib/net6.0/CefSharp.Core.dll": {
+            "rid": "win-x86",
+            "assetType": "runtime",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x86/lib/net6.0/CefSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "runtime",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x86/lib/net6.0/Ijwhost.dll": {
+            "rid": "win-x86",
+            "assetType": "runtime",
+            "fileVersion": "6.0.3324.36610"
+          },
+          "runtimes/win-arm64/native/CefSharp.BrowserSubprocess.Core.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-arm64/native/CefSharp.BrowserSubprocess.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-arm64/native/CefSharp.BrowserSubprocess.exe": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-arm64/native/CefSharp.BrowserSubprocess.runtimeconfig.json": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/CefSharp.BrowserSubprocess.Core.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x64/native/CefSharp.BrowserSubprocess.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x64/native/CefSharp.BrowserSubprocess.exe": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x64/native/CefSharp.BrowserSubprocess.runtimeconfig.json": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/CefSharp.BrowserSubprocess.Core.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x86/native/CefSharp.BrowserSubprocess.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x86/native/CefSharp.BrowserSubprocess.exe": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "158.0.70.0"
+          },
+          "runtimes/win-x86/native/CefSharp.BrowserSubprocess.runtimeconfig.json": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "CefSharp.WinForms.NETCore/158.0.70": {
+        "dependencies": {
+          "CefSharp.Common.NETCore": "158.0.70"
+        },
+        "runtime": {
+          "lib/net6.0-windows7.0/CefSharp.WinForms.dll": {
+            "assemblyVersion": "158.0.70.0",
+            "fileVersion": "158.0.70.0"
+          }
+        }
+      },
+      "chromiumembeddedframework.runtime/158.0.7": {}
+    }
+  },
+  "libraries": {
+    "BladeEngine.WebView/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CefSharp.Common.NETCore/158.0.70": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-46MBYrASasNyzdICqbp9XnM7aYtMOSG7ECrrVBgVlAf0n79pDp+vgoYYJLw7qIg66XWFu8da+qTQ/lU6cYFaWQ==",
+      "path": "cefsharp.common.netcore/158.0.70",
+      "hashPath": "cefsharp.common.netcore.158.0.70.nupkg.sha512"
+    },
+    "CefSharp.WinForms.NETCore/158.0.70": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KdHnoyUnDVsPdHpeWcmlyJv1RbguUHfkLo+cd701Jxeg6OxJ9/eCMfMLB5fL3kZDS1BBX2gcwlpCWCHtMJ4H4w==",
+      "path": "cefsharp.winforms.netcore/158.0.70",
+      "hashPath": "cefsharp.winforms.netcore.158.0.70.nupkg.sha512"
+    },
+    "chromiumembeddedframework.runtime/158.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hNmamYax3Q7AhfPAoSbipAPmeSNAOingrFUO57kWIBPB/88L2HUTEq/ORbBxCybcs10E94mAySjbdMXKzWKpPA==",
+      "path": "chromiumembeddedframework.runtime/158.0.7",
+      "hashPath": "chromiumembeddedframework.runtime.158.0.7.nupkg.sha512"
+    }
+  }
+}

@@ -2,3 +2,11 @@
 *.png binary
 *.ico binary
 *.gz binary
+*.dll binary
+*.exe binary
+*.bladelicense binary
+*.blademesh binary
+# Keep the published tree byte-for-byte, including third-party license notices.
+Preview/win-x64/** -text whitespace=cr-at-eol linguist-vendored
+Preview/win-x64/**/licenses/** -whitespace
+Preview/win-x64/**/LICENSE* -whitespace

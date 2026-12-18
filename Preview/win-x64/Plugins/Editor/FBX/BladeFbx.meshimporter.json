@@ -1,0 +1,7 @@
+{
+  "id": "blade.fbx",
+  "extensions": [".fbx"],
+  "library": "BladeFbxImporter.dll",
+  "entryPrefix": "BladeFbx",
+  "apiVersion": 1
+}

@@ -1,0 +1,5 @@
+using BladeEngine;
+
+public sealed class __CLASS_NAME__ : BladeEngine.Camera
+{
+}

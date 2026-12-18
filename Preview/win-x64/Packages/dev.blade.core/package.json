@@ -1,0 +1,7 @@
+{
+  "name": "dev.blade.core",
+  "displayName": "Blade Core Assets",
+  "version": "0.3.0",
+  "type": "assets",
+  "description": "Built-in meshes and shaders. Create-menu templates are Editor resources outside the Packages browser."
+}

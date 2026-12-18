@@ -1,0 +1,14 @@
+{
+  "name": "dev.blade.framework",
+  "displayName": "Blade Managed Framework",
+  "version": "0.3.0",
+  "type": "framework-source",
+  "description": "World, input, rendering contracts, serialization, scripting and frame loop sources. UI lives in dev.blade.ui.",
+  "assemblies": [
+    "Runtime/BladeEngine.World/BladeEngine.World.csproj",
+    "Runtime/Managed/Contracts/BladeEngine.Runtime.Contracts.csproj",
+    "Runtime/Managed/Protocol/BladeEngine.Runtime.Protocol.csproj",
+    "Runtime/BladeEngine.Runtime/BladeEngine.Runtime.csproj",
+    "Runtime/BladeEngine.Runtime/Loop/BladeEngine.Loop.csproj"
+  ]
+}

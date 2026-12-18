@@ -24,3 +24,9 @@
 /Kernel/
 /SDK/
 EngineBuild.targets
+!/Preview/win-x64/*.dll
+!/Preview/win-x64/*.exe
+!/Preview/win-x64/Plugins/**/*.dll
+!/Preview/win-x64/Tools/ShaderLab/*.dll
+!/Preview/win-x64/Tools/ShaderLab/*.exe
+!/Preview/win-x64/BladeKernel.bladelicense

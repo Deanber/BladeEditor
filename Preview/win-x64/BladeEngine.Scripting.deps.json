@@ -1,0 +1,120 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "BladeEngine.Scripting/1.0.0": {
+        "dependencies": {
+          "BladeEngine.Runtime.Contracts": "1.0.0",
+          "BladeEngine.Runtime.Protocol": "1.0.0"
+        },
+        "runtime": {
+          "BladeEngine.Scripting.dll": {}
+        }
+      },
+      "BladeEngine.Loop/1.0.0": {
+        "runtime": {
+          "BladeEngine.Loop.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.Runtime.Contracts/1.0.0": {
+        "dependencies": {
+          "BladeEngine.Loop": "1.0.0",
+          "BladeEngine.World": "1.0.0"
+        },
+        "runtime": {
+          "BladeEngine.Runtime.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.Runtime.Protocol/1.0.0": {
+        "dependencies": {
+          "BladeEngine.UI": "1.0.0",
+          "BladeEngine.World": "1.0.0"
+        },
+        "runtime": {
+          "BladeEngine.Runtime.Protocol.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.TextMeshPro/1.0.0": {
+        "dependencies": {
+          "BladeEngine.World": "1.0.0"
+        },
+        "runtime": {
+          "BladeEngine.TextMeshPro.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.UI/1.0.0": {
+        "dependencies": {
+          "BladeEngine.TextMeshPro": "1.0.0",
+          "BladeEngine.World": "1.0.0"
+        },
+        "runtime": {
+          "BladeEngine.UI.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.World/1.0.0": {
+        "runtime": {
+          "BladeEngine.World.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BladeEngine.Scripting/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.Loop/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.Runtime.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.Runtime.Protocol/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.TextMeshPro/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.UI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.World/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

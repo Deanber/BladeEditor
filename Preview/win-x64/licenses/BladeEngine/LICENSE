@@ -1,0 +1,22 @@
+BladeEngine Kernel - Commercial License Notice
+
+Copyright (c) 2026 Deanber. All rights reserved.
+
+The first-party BladeEngine kernel implementations, libraries and their
+compiled forms are proprietary. Use, copying, modification, distribution
+and deployment of these components require a separate commercial license
+from the rights holder, except to the extent independently permitted by
+applicable law or an existing license. This notice does not grant any
+license or set prices, seat counts, duration or redistribution rights.
+
+Covered components include BladeEngine.Runtime, BladeEngine.Rendering,
+BladeEngine.App, BladeEditor.RenderCore, BladeEngine.UI.Windows, the
+first-party FBX and Jolt bridges, and first-party BladeEngine.* managed
+runtime libraries. The notice also covers the first-party implementation
+in the kernel SDK and the private license issuance tools.
+
+The MIT license for Blade Editor applies separately to the editor host,
+workspace and editor extension code. Linking to the kernel does not
+change the license of the editor or of an independently authored project.
+Third-party code and assets retain their own licenses. Existing grants
+for earlier releases are unaffected.

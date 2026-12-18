@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1320 364" width="1320" height="364" role="img" aria-labelledby="title description">
+  <title id="title">Blade Editor</title>
+  <desc id="description">An island lighthouse, pine trees and a small sailboat on an isometric scene grid.</desc>
+  <defs>
+    <clipPath id="canvas"><rect width="1320" height="364" rx="24"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b1746"/><stop offset=".52" stop-color="#24499b"/><stop offset="1" stop-color="#102957"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop stop-color="#080f22"/><stop offset=".36" stop-color="#09132b"/><stop offset=".57" stop-color="#091936" stop-opacity=".8"/><stop offset=".81" stop-color="#152450" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sunset">
+      <stop stop-color="#ffb094"/><stop offset=".25" stop-color="#f187a3"/><stop offset=".62" stop-color="#5f59cb" stop-opacity=".76"/><stop offset="1" stop-color="#2a4699" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1=".35" y1="0" x2=".62" y2="1">
+      <stop stop-color="#337cef"/><stop offset=".43" stop-color="#37cde7"/><stop offset="1" stop-color="#1563dc"/>
+    </linearGradient>
+    <linearGradient id="shore" x1=".3" y1="0" x2=".6" y2="1">
+      <stop stop-color="#e8fcaf"/><stop offset=".52" stop-color="#6ce0b8"/><stop offset="1" stop-color="#16a1b1"/>
+    </linearGradient>
+    <linearGradient id="beam"><stop stop-color="#ffcc80" stop-opacity="0"/><stop offset="1" stop-color="#fff6bb" stop-opacity=".88"/></linearGradient>
+    <radialGradient id="lit"><stop stop-color="#ffefa1"/><stop offset=".3" stop-color="#ffb94c" stop-opacity=".72"/><stop offset="1" stop-color="#ff9362" stop-opacity="0"/></radialGradient>
+    <linearGradient id="mark" x1=".18" y1=".1" x2=".76" y2=".9">
+      <stop stop-color="#40f4ff"/><stop offset=".52" stop-color="#00adff"/><stop offset="1" stop-color="#1550ff"/>
+    </linearGradient>
+    <pattern id="tiles" patternUnits="userSpaceOnUse" width="106" height="46" x="33" y="9">
+      <path d="M0 0 106 46M0 46 106 0" fill="none" stroke="#84caff" opacity=".27"/>
+    </pattern>
+    <g id="pine">
+      <path d="M-2 2h5v-19h-5z" fill="#283a61"/>
+      <path d="M-14-11 0-40 14-11 0-5z" fill="#176f7a"/>
+      <path d="M-14-11 0-40V-5z" fill="#3bcbc0"/>
+      <path d="M-11-22 0-49 11-22 0-17z" fill="#15536c"/>
+      <path d="M-11-22 0-49V-17z" fill="#57ddbe"/>
+      <path d="M-8-33 0-57 8-33 0-28z" fill="#168c89"/>
+      <path d="M-8-33 0-57V-28z" fill="#8af3c9"/>
+    </g>
+    <g id="rock"><path fill="#4c74a7" d="m-12 0 6-8 11-2 9 10-11 5z"/><path fill="#97b4d3" d="m-12 0 6-8 11-2-4 7z"/><path fill="#2a4988" d="m1-3 4-7 9 10-11 5z"/></g>
+    <path id="spark" d="M0-6 1-1 6 0 1 1 0 6-1 1-6 0-1-1Z" fill="#d1ffff"/>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="1320" height="364" fill="url(#sky)"/>
+    <ellipse cx="1035" cy="149" rx="517" ry="241" fill="url(#sunset)"/>
+    <g fill="#e1ebff">
+      <circle cx="535" cy="37" r="1.2"/>
+      <circle cx="757" cy="62" r="1.7"/>
+      <circle cx="1220" cy="74" r="0.9"/>
+      <circle cx="1031" cy="32" r="1.2"/>
+      <circle cx="868" cy="46" r="1.7"/>
+      <circle cx="1157" cy="46" r="0.9"/>
+      <circle cx="646" cy="220" r="1.2"/>
+      <circle cx="792" cy="99" r="1.7"/>
+      <circle cx="1094" cy="91" r="0.9"/>
+      <circle cx="1281" cy="42" r="1.2"/>
+      <circle cx="700" cy="135" r="1.7"/>
+      <circle cx="1264" cy="108" r="0.9"/>
+      <circle cx="936" cy="26" r="1.2"/>
+      <circle cx="854" cy="77" r="1.7"/>
+      <circle cx="1105" cy="25" r="0.9"/>
+      <circle cx="784" cy="25" r="1.2"/>
+      <circle cx="1172" cy="106" r="1.7"/>
+      <circle cx="724" cy="38" r="0.9"/>
+      <use xlink:href="#spark" x="811" y="52"/><use xlink:href="#spark" x="1184" y="71"/>
+      <use xlink:href="#spark" x="1076" y="52"/><use xlink:href="#spark" x="1280" y="140"/>
+    </g>
+    <path fill="#3d4b9b" d="M467 193 691 139 733 157 834 119 884 145 916 128 977 176 1130 119 1172 136 1258 94 1320 129V217H467Z"/>
+    <path fill="#273a84" d="M512 178 760 136 838 174 873 158 916 180 1129 170 1227 130 1287 150 1320 139V234H512Z"/>
+    <path fill="#152859" d="M0 184H1320V364H0Z"/>
+    <path fill="url(#tiles)" d="M0 184H1320V364H0Z"/>
+    <rect width="1320" height="364" fill="url(#night)"/>
+    <!-- A raised water tile in the scene view. -->
+    <path fill="#0a3588" d="M745 215 987 311 1229 215V237L987 338 745 237Z"/>
+    <path fill="#1154c8" d="M745 215 987 311V338L745 237Z"/>
+    <path fill="#073d97" d="M745 231 987 330V338L745 237Z"/>
+    <path fill="#0e2368" d="M987 330 1229 231V237L987 338Z"/>
+    <path fill="url(#sea)" stroke="#73eaff" stroke-width="1.2" d="M745 215 987 119 1229 215 987 315Z"/>
+    <path fill="#2178d4" d="m801 215 115-52 155 6 102 39-49 38-85 21-93 14-61-27z"/>
+    <path fill="#7ffff8" d="m841 225 53-48 150-25 104 52-21 30-88 24-84 18-74-23z"/>
+    <path fill="#257fb7" d="m851 224 45-42 140-24 106 46-23 26-81 24-83 19-67-24z"/>
+    <g fill="none" stroke="#c6feff" stroke-width="2.2" stroke-linecap="round">
+      <path d="M787 212h19m38 22h14m28 17h12m38 34h17m42-14h12m-19 20h28m99-34h16m47-38h20m-41-13h10"/>
+      <path opacity=".58" d="M805 217h28m21 24h16m120 42h9m42-20h25m-42 25h9m-73 5h11m181-64h21m17-14h9"/>
+    </g>
+    <!-- Basalt cliffs and the winding path to the light. -->
+    <path fill="#2a427c" d="M862 183 913 160 1035 144 1107 179 1128 212 1098 232 1047 237 1028 249 990 252 953 267 918 252 911 232 880 229 854 214Z"/>
+    <path fill="#535b9f" d="M862 183 901 192 880 229 854 214Z"/>
+    <path fill="#7b82b9" d="M862 183 905 191 885 206 854 214Z"/>
+    <path fill="#151f5b" d="M901 192 915 202 911 232 880 229Z"/>
+    <path fill="#6973ad" d="M915 202 948 217 918 252 911 232Z"/>
+    <path fill="#364c8f" d="M948 217 953 267 918 252Z"/>
+    <path fill="#1b306d" d="M948 217 988 205 990 252 953 267Z"/>
+    <path fill="#0f2355" d="M991 242 953 267 966 230 988 205Z"/>
+    <path fill="#566ab2" d="M988 205 1028 249 990 252Z"/>
+    <path fill="#384c90" d="M988 205 1036 203 1028 249Z"/>
+    <path fill="#162660" d="M1036 203 1068 193 1047 237 1028 249Z"/>
+    <path fill="#223573" d="M1068 193 1107 179 1098 232 1047 237Z"/>
+    <path fill="#46569e" d="M1107 179 1128 212 1098 232Z"/>
+    <path fill="url(#shore)" d="m862 183 58-37 78-9 65 16 44 26-39 14-32 10-48 2-40 12-33-15-14-10Z"/>
+    <path fill="#329e94" d="m873 178 49-21 34 13-55 22-39-9zm134 21 44-26 56 6-39 14-32 10-48 2z"/>
+    <path fill="#fff3bb" d="m933 210 22-19 33-4-23-15 9-3 33 20-45 6-16 20Z"/>
+    <path fill="#123866" opacity=".5" d="m963 177 35-11 77 11-29 10-34-1z"/>
+    <g>
+      <use xlink:href="#pine" transform="translate(1058 165) scale(1.13)"/>
+      <use xlink:href="#pine" transform="translate(1084 177) scale(.75)"/>
+      <use xlink:href="#pine" transform="translate(1040 182) scale(.78)"/>
+      <use xlink:href="#pine" transform="translate(920 165) scale(.9)"/>
+      <use xlink:href="#pine" transform="translate(891 182) scale(.72)"/>
+      <use xlink:href="#pine" transform="translate(908 190) scale(1.15)"/>
+      <use xlink:href="#pine" transform="translate(929 188) scale(.7)"/>
+      <use xlink:href="#rock" transform="translate(843 211) scale(1.3)"/>
+      <use xlink:href="#rock" transform="translate(876 224) scale(.57)"/>
+      <use xlink:href="#rock" transform="translate(1104 227) scale(.92)"/>
+      <use xlink:href="#rock" transform="translate(1130 216) scale(.63)"/>
+      <use xlink:href="#rock" transform="translate(1005 250) scale(.8)"/>
+      <use xlink:href="#rock" transform="translate(1020 253) scale(.48)"/>
+    </g>
+    <!-- Beacon, lens and three planes of the tower. -->
+    <path fill="url(#beam)" d="M631 10 985 80 985 89 631 141Z"/>
+    <path fill="#ffe995" opacity=".52" d="M659 71 984 83 984 85Z"/>
+    <path fill="#31436f" d="M951 168 966 160H1008L1019 173 989 184 953 176Z"/>
+    <path fill="#fff0c7" d="M954 168 965 103 998 103 1009 168 985 175Z"/>
+    <path fill="#d9dcf5" d="M980 106 998 103 1009 168 985 175Z"/>
+    <path fill="#8a90c5" d="M994 105 998 103 1009 168 995 172Z"/>
+    <path fill="#f75437" d="M962 120 982 125 1001 119 1004 139 983 146 959 140Z"/>
+    <path fill="#ba3051" d="M982 125 1001 119 1004 139 983 146Z"/>
+    <path fill="#82275a" d="M995 121 1001 119 1004 139 995 142Z"/>
+    <path fill="#3c325b" d="M965 171v-13q5-9 10 1v14Z"/>
+    <path d="M988 153v8m-17-53v7" stroke="#2b3461" stroke-width="4"/>
+    <path fill="#212854" d="M954 94H1008V101L981 110 954 101Z"/>
+    <path fill="#fe8c52" d="M954 94 981 87 1008 94 981 101Z"/>
+    <path fill="#ffd965" d="M965 72H997V92L981 97 965 92Z"/>
+    <circle fill="url(#lit)" cx="979" cy="83" r="57"/>
+    <circle fill="#fffce0" cx="979" cy="83" r="10"/>
+    <path stroke="#292e56" stroke-width="3" d="M964 71V93M997 71V93M987 73V96M981 56V36"/>
+    <path fill="#f86348" d="M954 71 981 51 1008 71 981 77Z"/>
+    <path fill="#a52750" d="M981 51 1008 71 981 77Z"/>
+    <path fill="#ffa960" d="M954 71 981 51 970 74Z"/>
+    <path stroke="#252451" stroke-width="3" fill="none" d="M955 71 981 77 1007 71"/>
+    <circle cx="981" cy="37" r="3" fill="#ffbe63"/>
+    <!-- Scene selection brackets, transform handles and a boat. -->
+    <g stroke="#f2fcff" stroke-width="1.8" opacity=".93" fill="none">
+      <path d="M944 45h-11v11m85-11h11v11m-96 111v11h11m74 0h11v-11"/>
+    </g>
+    <g transform="translate(1207 103)" stroke-width="3.5">
+      <path stroke="#85ffd2" d="M0 0V-39"/><path fill="#85ffd2" d="M-5-35 0-49 5-35Z"/>
+      <path stroke="#ff887b" d="M0 0 34 16"/><path fill="#ff887b" d="M31 9 44 21 27 18Z"/>
+      <path stroke="#62caff" d="M0 0-34 16"/><path fill="#62caff" d="M-31 9-44 21-27 18Z"/>
+      <circle r="5" fill="white"/>
+    </g>
+    <g transform="translate(1084 255)">
+      <path d="M-25 2 5 9 32 0 13 9-8 11Z" fill="#9cffff"/>
+      <path d="M-17-2 19-5 10 4-10 5Z" fill="#14326c"/>
+      <path d="M1-3V-37" stroke="#27356b" stroke-width="2"/>
+      <path d="M-3-36-4-6-21-8Z" fill="#fff4d5"/><path d="M4-28 17-9 4-7Z" fill="#ff9973"/>
+    </g>
+    <g transform="translate(53 92) scale(.65)">
+      <path fill="url(#mark)" fill-rule="evenodd" d="M61 40H204L218 58 198 69 168 96 173 80 165 71H120L107 107H155L44 159 75 71H50ZM195 122 222 152 203 197 174 221H88L82 199 106 175 99 193H158L171 184 182 160 170 151H153Z"/>
+      <path fill="#071228" stroke="#071228" stroke-width="14" d="M45 164 75 149 168 97 198 69 242 49 211 95 91 176 74 190Z"/>
+      <path fill="#f5f9ff" d="M61 171 168 99 199 70 242 49 211 95 75 187Z"/>
+      <path fill="#adc2e4" d="M68 181 177 106 242 49 211 95 75 187Z"/>
+      <path fill="#dbe7fa" stroke="#071228" stroke-width="3" d="M30 168 46 161 79 190 82 213 62 190ZM50 180 68 196 27 228 13 226 11 213Z"/>
+      <path d="m27 201 13 14m-4-22 13 14m-4-22 13 14" stroke="#071228" stroke-width="5"/>
+    </g>
+    <text x="240" y="195" fill="#f4f8ff" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="85" letter-spacing="-3.4">Blade <tspan fill="#6adaff">Editor</tspan></text>
+    <text x="246" y="239" fill="#a4c4e9" font-family="Consolas, monospace" font-size="20" font-weight="600" letter-spacing="2">WINDOWS x64<tspan fill="#4880b1" dx="18">/</tspan><tspan dx="18">.NET 9</tspan><tspan fill="#4880b1" dx="18">/</tspan><tspan dx="18">C#</tspan></text>
+  </g>
+</svg>

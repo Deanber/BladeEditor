@@ -1,0 +1,12 @@
+using BladeEngine;
+
+public sealed class __CLASS_NAME__ : MonoBehaviour
+{
+    protected override void Start()
+    {
+    }
+
+    protected override void Update(float deltaTime)
+    {
+    }
+}

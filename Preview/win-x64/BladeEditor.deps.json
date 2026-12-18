@@ -1,0 +1,222 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {},
+    ".NETCoreApp,Version=v9.0/win-x64": {
+      "BladeEditor/1.0.0": {
+        "dependencies": {
+          "Mono.Cecil": "0.11.6",
+          "BladeEngine.Loop": "1.0.0.0",
+          "BladeEngine.Physics.Jolt": "1.0.0.0",
+          "BladeEngine.Runtime.Contracts": "1.0.0.0",
+          "BladeEngine.Runtime.Protocol": "1.0.0.0",
+          "BladeEngine.Scripting": "1.0.0.0",
+          "BladeEngine.TextMeshPro": "1.0.0.0",
+          "BladeEngine.UI": "1.0.0.0",
+          "BladeEngine.WebView": "1.0.0.0",
+          "BladeEngine.World": "1.0.0.0",
+          "BladePlayer": "1.0.0.0",
+          "BladePlayer.Launcher": "1.0.0.0",
+          "BladeProject.Runtime": "1.0.0.0"
+        },
+        "runtime": {
+          "BladeEditor.dll": {}
+        }
+      },
+      "Mono.Cecil/0.11.6": {
+        "runtime": {
+          "lib/netstandard2.0/Mono.Cecil.Mdb.dll": {
+            "assemblyVersion": "0.11.6.0",
+            "fileVersion": "0.11.6.0"
+          },
+          "lib/netstandard2.0/Mono.Cecil.Pdb.dll": {
+            "assemblyVersion": "0.11.6.0",
+            "fileVersion": "0.11.6.0"
+          },
+          "lib/netstandard2.0/Mono.Cecil.Rocks.dll": {
+            "assemblyVersion": "0.11.6.0",
+            "fileVersion": "0.11.6.0"
+          },
+          "lib/netstandard2.0/Mono.Cecil.dll": {
+            "assemblyVersion": "0.11.6.0",
+            "fileVersion": "0.11.6.0"
+          }
+        }
+      },
+      "BladeEngine.Loop/1.0.0.0": {
+        "runtime": {
+          "BladeEngine.Loop.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.Physics.Jolt/1.0.0.0": {
+        "runtime": {
+          "BladeEngine.Physics.Jolt.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.Runtime.Contracts/1.0.0.0": {
+        "runtime": {
+          "BladeEngine.Runtime.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.Runtime.Protocol/1.0.0.0": {
+        "runtime": {
+          "BladeEngine.Runtime.Protocol.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.Scripting/1.0.0.0": {
+        "runtime": {
+          "BladeEngine.Scripting.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.TextMeshPro/1.0.0.0": {
+        "runtime": {
+          "BladeEngine.TextMeshPro.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.UI/1.0.0.0": {
+        "runtime": {
+          "BladeEngine.UI.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.WebView/1.0.0.0": {
+        "runtime": {
+          "BladeEngine.WebView.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeEngine.World/1.0.0.0": {
+        "runtime": {
+          "BladeEngine.World.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladePlayer/1.0.0.0": {
+        "runtime": {
+          "BladePlayer.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladePlayer.Launcher/1.0.0.0": {
+        "runtime": {
+          "BladePlayer.Launcher.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BladeProject.Runtime/1.0.0.0": {
+        "runtime": {
+          "BladeProject.Runtime.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BladeEditor/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Mono.Cecil/0.11.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-f33RkDtZO8VlGXCtmQIviOtxgnUdym9xx/b1p9h91CRGOsJFxCFOFK1FDbVt1OCf1aWwYejUFa2MOQyFWTFjbA==",
+      "path": "mono.cecil/0.11.6",
+      "hashPath": "mono.cecil.0.11.6.nupkg.sha512"
+    },
+    "BladeEngine.Loop/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.Physics.Jolt/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.Runtime.Contracts/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.Runtime.Protocol/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.Scripting/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.TextMeshPro/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.UI/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.WebView/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.World/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladePlayer/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladePlayer.Launcher/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeProject.Runtime/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

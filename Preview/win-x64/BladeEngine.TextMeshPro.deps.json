@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "BladeEngine.TextMeshPro/1.0.0": {
+        "dependencies": {
+          "BladeEngine.World": "1.0.0"
+        },
+        "runtime": {
+          "BladeEngine.TextMeshPro.dll": {}
+        }
+      },
+      "BladeEngine.World/1.0.0": {
+        "runtime": {
+          "BladeEngine.World.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BladeEngine.TextMeshPro/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BladeEngine.World/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

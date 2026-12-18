@@ -1,0 +1,14 @@
+{
+  "name": "dev.blade.ui",
+  "displayName": "Blade UI",
+  "version": "0.3.0",
+  "type": "framework-source",
+  "description": "C# retained UI, controls, layout, SDF and vector text, vector drawing, events, UI render transport and optional WebUI panels.",
+  "dependencies": {
+    "dev.blade.framework": "0.3.0"
+  },
+  "assemblies": [
+    "Runtime/BladeEngine.UI.csproj",
+    "TextMeshPro.Runtime/BladeEngine.TextMeshPro.csproj"
+  ]
+}

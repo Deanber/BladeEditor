@@ -1,0 +1,15 @@
+using System.Numerics;
+using BladeEditor;
+using BladeEngine;
+
+public static class __CLASS_NAME__
+{
+    [DrawGizmo(GizmoType.Selected)]
+    private static void Draw(Transform component, EditorGizmoContext gizmos)
+    {
+        // Coordinates are local to this component's Transform.
+        gizmos.PackedColor = 0xff63d4ff;
+        gizmos.DrawWireCube(Vector3.Zero, Vector3.One);
+        gizmos.DrawRay(Vector3.Zero, Vector3.UnitZ * 2);
+    }
+}

@@ -73,7 +73,9 @@ internal sealed partial class Program
             foreach (string id in new[] { "scene", "game", "hierarchy", "inspector", "project", "console", "layers" })
                 RegisterPanelMenu(menus, id, "Window", _dockPanels[id], priority++);
             RegisterPanelMenu(menus, "stats", "Window/Analysis", "Rendering Stats", 850);
+#if BLADE_WEBVIEW_WINDOWS
             menus.Register("Window/Web Preview", ToggleWebPreview, 870, isChecked: () => _webOverlays.IsPreviewOpen);
+#endif
 
             menus.Register("Layout/Save Layout…", () => EditText("Layout name", "", name =>
             {

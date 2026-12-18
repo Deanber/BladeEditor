@@ -1,0 +1,9 @@
+{
+  "name": "dev.blade.2d",
+  "displayName": "Blade 2D",
+  "version": "0.1.0",
+  "description": "2D texture and sprite import pipeline (Texture2D sub-assets, sprite slicing, and Unity-style import settings).",
+  "dependencies": {
+    "dev.blade.framework": "0.3.0"
+  }
+}

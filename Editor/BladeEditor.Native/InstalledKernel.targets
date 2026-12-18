@@ -4,24 +4,27 @@
     <BladeEditorLicense>../../LICENSE</BladeEditorLicense>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
-    <DefineConstants>$(DefineConstants);BLADE_KERNEL_DISTRIBUTION;BLADE_WEBVIEW_WINDOWS</DefineConstants>
+    <DefineConstants>$(DefineConstants);BLADE_KERNEL_DISTRIBUTION</DefineConstants>
+    <BladeWebViewEnabled Condition="'$(BladeWebViewEnabled)' == ''">true</BladeWebViewEnabled>
+    <DefineConstants Condition="'$(BladeWebViewEnabled)' == 'true'">$(DefineConstants);BLADE_WEBVIEW_WINDOWS</DefineConstants>
     <BladeKernelDir Condition="'$(BladeKernelDir)' == ''">$(BLADE_KERNEL_DIR)</BladeKernelDir>
+    <BladeKernelDir Condition="'$(BladeKernelDir)' == ''">$(MSBuildThisFileDirectory)../../Preview/win-x64</BladeKernelDir>
   </PropertyGroup>
   <Target Name="RequireKernel" BeforeTargets="PrepareForBuild">
     <Error Condition="'$(BladeKernelDir)' == '' Or !Exists('$(BladeKernelDir)/BladeEditor.RenderCore.dll') Or !Exists('$(BladeKernelDir)/BladeEngine.World.dll')"
-           Text="Set BLADE_KERNEL_DIR to the full path of an installed Windows x64 Blade kernel. See README.md." />
+           Text="Restore Preview/win-x64 or set BLADE_KERNEL_DIR to a matching Windows x64 installation. See CONTRIBUTING.md." />
   </Target>
-  <ItemGroup>
+  <ItemGroup Condition="'$(BladeWebViewEnabled)' == 'true'">
     <PackageReference Include="CefSharp.WinForms.NETCore" Version="[158.0.70]" />
     <Content Include="@(CefRuntimeWin64Locales)" Link="locales/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   <ItemGroup Condition="'$(BladeKernelDir)' != '' And Exists('$(BladeKernelDir)/BladeEditor.RenderCore.dll')">
     <KernelReference Include="BladeEngine.Loop;BladeEngine.Physics.Jolt;BladeEngine.Runtime.Contracts;BladeEngine.Runtime.Protocol;BladeEngine.Scripting;BladeEngine.TextMeshPro;BladeEngine.UI;BladeEngine.WebView;BladeEngine.World;BladePlayer;BladePlayer.Launcher;BladeProject.Runtime" />
-    <Reference Include="@(KernelReference->'$(BladeKernelDir)/%(Identity).dll')" Private="true" />
+    <Reference Include="@(KernelReference->'$(BladeKernelDir)/%(Identity).dll')" Private="true" ExternallyResolved="true" />
     <KernelFile Include="BladeEditor.RenderCore.dll;BladeEngine.Runtime.dll;BladeEngine.Rendering.dll;BladeEngine.UI.Windows.dll;BladeEngine.App.dll;dxcompiler.dll;dxil.dll" />
     <Content Include="@(KernelFile->'$(BladeKernelDir)/%(Identity)');$(BladeKernelDir)/BladePlayer*.exe;$(BladeKernelDir)/BladePlayer*.json"
              Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(BladeKernelDir)/BladeKernel.bladelicense" Condition="Exists('$(BladeKernelDir)/BladeKernel.bladelicense')" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(BladeKernelDir)/BladeKernel.bladelicense" Condition="Exists('$(BladeKernelDir)/BladeKernel.bladelicense')" Link="%(Filename)%(Extension)" CopyToOutputDirectory="Always" />
     <Content Include="$(BladeKernelDir)/BladeEngine.*.deps.json;$(BladeKernelDir)/BladeProject.Runtime.deps.json"
              Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(BladeKernelDir)/Documentation/TRANSFORM_COMPONENTS.md;$(BladeKernelDir)/Documentation/UGUI_FRAMEWORK.md"
@@ -29,7 +32,11 @@
              Link="Documentation/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(BladeKernelDir)/Plugins/**/*.dll;$(BladeKernelDir)/Plugins/**/*.json;$(BladeKernelDir)/Plugins/**/*.md;$(BladeKernelDir)/Plugins/**/*.txt;$(BladeKernelDir)/Plugins/**/LICENSE"
              Link="Plugins/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(BladeKernelDir)/Tools/ShaderLab/*" Link="Tools/ShaderLab/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(BladeKernelDir)/Tools/ShaderLab/BladeShaderCompiler*;$(BladeKernelDir)/Tools/ShaderLab/BladeEngine.World.deps.json"
+             Exclude="$(BladeKernelDir)/Tools/ShaderLab/*.pdb" Link="Tools/ShaderLab/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The shader compiler must ship the same protected World as the editor. -->
+    <Content Include="$(BladeKernelDir)/BladeEngine.World.dll;$(BladeKernelDir)/dxcompiler.dll;$(BladeKernelDir)/dxil.dll"
+             Link="Tools/ShaderLab/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(BladeKernelDir)/Packages/**/package.json;$(BladeKernelDir)/Packages/**/*.blademesh;$(BladeKernelDir)/Packages/**/*.shader;$(BladeKernelDir)/Packages/**/*.cginc;$(BladeKernelDir)/Packages/**/LICENSE*;$(BladeKernelDir)/Packages/**/NOTICE*"
              Link="Packages/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(BladeKernelDir)/licenses/**/*" Exclude="$(BladeKernelDir)/licenses/BladeEditor/**;$(BladeKernelDir)/licenses/Mono.Cecil/**"

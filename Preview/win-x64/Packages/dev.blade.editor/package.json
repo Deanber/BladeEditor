@@ -1,0 +1,9 @@
+{
+  "name": "dev.blade.editor",
+  "displayName": "Blade Editor Extensions",
+  "version": "0.3.0",
+  "type": "editor-api-source",
+  "description": "Sources of the native Editor's panels, gizmos, menus, settings and extension APIs.",
+  "dependencies": { "dev.blade.framework": "0.3.0" },
+  "assembly": "BladeEditor"
+}
