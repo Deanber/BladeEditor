@@ -1,0 +1,14 @@
+using BladeEditor;
+
+public static class __CLASS_NAME__
+{
+    private const string EnabledKey = "__CLASS_NAME__.Enabled";
+
+    [SettingsProvider]
+    private static BladeEditor.SettingsProvider CreateSettings() =>
+        new("Preferences/__CLASS_NAME__", SettingsScope.User, ["enabled"])
+        {
+            drawHandler = fields => fields.Toggle("Enabled", () => EditorPrefs.GetBool(EnabledKey, true),
+                value => EditorPrefs.SetBool(EnabledKey, value))
+        };
+}

@@ -1,0 +1,7 @@
+<Project>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)*.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildThisFileDirectory)../SourcePackages/dev.blade.webview/BladeWebView.targets"
+          Condition="Exists('$(MSBuildThisFileDirectory)../SourcePackages/dev.blade.webview/BladeWebView.targets')" />
+</Project>

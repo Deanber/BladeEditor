@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "BladeEditor": {
+      "commandName": "Project",
+      "commandLineArgs": "--backend dx12",
+      "nativeDebugging": true
+    }
+  }
+}

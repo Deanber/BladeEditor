@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>BladeEditor</RootNamespace>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Copyright>Copyright (c) 2026 Deanber</Copyright>
+    <ApplicationManifest>../BladeEditor/app.manifest</ApplicationManifest>
+    <ApplicationIcon>../BladeEditor/BladeEditor.ico</ApplicationIcon>
+  </PropertyGroup>
+  <Import Project="EngineBuild.targets" Condition="Exists('EngineBuild.targets')" />
+  <Import Project="InstalledKernel.targets" Condition="!Exists('EngineBuild.targets')" />
+  <ItemGroup>
+    <AssemblyMetadata Include="License" Value="MIT" />
+    <PackageReference Include="Mono.Cecil" Version="0.11.6" />
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App" />
+    <Content Include="$(BladeEditorLicense)" Link="licenses/BladeEditor/LICENSE"
+             CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="../../LICENSES/Mono.Cecil.txt" Link="licenses/Mono.Cecil/LICENSE"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Resources/ProjectIcons/*.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../BladeEditor/BladeEditor.png" Link="Resources/BladeEditor.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Resources/SceneTools/*.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Compile Include="../BladeEditor/Docking/*.cs;../BladeEditor/Host/*.cs;../BladeEditor/Runtime/*.cs" />
+    <Compile Include="../ProjectTemplates/FullEditor/*.cs;../ProjectTemplates/FullEditor/Panels/*.cs;../ProjectTemplates/FullEditor/Projects/*.cs" />
+    <EmbeddedResource Include="../ProjectTemplates/WebPlayer/*.js" LogicalName="WebPlayer.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../ProjectTemplates/WebPlayer/Jolt/*.gz;../ProjectTemplates/WebPlayer/Jolt/LICENSE.txt"
+                      LogicalName="Jolt.%(Filename)%(Extension)" />
+    <Compile Include="../SourcePackages/dev.blade.ui/Editor/UiCreationMenus.cs" />
+    <Compile Include="../SourcePackages/dev.blade.2d/Editor/*.cs" />
+    <Compile Include="../ProjectTemplates/Default/Editor/Assets/*.cs" />
+    <Content Include="../docs/*.md" Link="Documentation/%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../SourcePackages/dev.blade.core/Templates/**/*" Link="ProjectTemplates/AssetTemplates/%(RecursiveDir)%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Import Project="../WebOverlay/EditorWebOverlay.targets" />
+</Project>
